@@ -30,9 +30,9 @@ Norges Myalgisk Encefalopati Forening
 
 Helsetjenestebruk og sykefravær i 2023 sammenlignet med trender før pandemien i Norge
 
-# Det oppsto en feil.
+# Bir hata oluştu.
 
-Kan ikke kjøre JavaScript.
+JavaScript çalıştırılamıyor.
 
 Nasjonal kompetansetjeneste for CFS/ME
 

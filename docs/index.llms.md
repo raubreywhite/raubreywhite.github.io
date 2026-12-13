@@ -14,15 +14,15 @@ From 2015 to 2022 he was statistical lead for the Norwegian Mortality Monitoring
 
 ## Scientific Production
 
-[101](publications.llms.md)
+[102](publications.llms.md)
 
 Publications
 
-[70,307](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
+[70,571](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
 
 Citations
 
-[47](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
+[48](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
 
 h-index
 
@@ -126,7 +126,7 @@ Aberrations in medically certified sick leave and primary healthcare consultatio
 
 White et al. · *Archives of Public Health* [\[ DOI \]](https://doi.org/10.1186/s13690-024-01411-4) [\[ PDF \]](https://www.rwhite.no/articles/2024-white.pdf)
 
-[View all 101 publications →](publications.llms.md)
+[View all 102 publications →](publications.llms.md)
 
 ## Education
 

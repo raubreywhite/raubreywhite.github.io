@@ -22,25 +22,25 @@ A common aim in the field of epidemiology is to precisely measure the associatio
 
 Consider the following simple linear regression model:
 
-\\ \text{Formula 1: } Y_i = \beta_0 + \beta_1 X_i + \epsilon_i,\\ i=1 \dots n \\
+$$\text{Formula 1: } Y_i = \beta_0 + \beta_1 X_i + \epsilon_i,\ i=1 \dots n$$
 
-where \\Y_i\\ is the outcome, \\X_i\\ is the exposure, and \\\epsilon_i\\ is the error term. The parameter of interest is \\\beta_1\\, which represents the association between the exposure and the outcome.
+where $Y_i$ is the outcome, $X_i$ is the exposure, and $\epsilon_i$ is the error term. The parameter of interest is $\beta_1$, which represents the association between the exposure and the outcome.
 
-Now, if there is a confounder \\C_i\\ that is associated with both \\X\\ and \\Y\\, then the estimate of \\\beta_1\\ in Formula 1 will be biased. An unbiased estimate of \\\beta_1\\ can be obtained by adjusting for the confounder:
+Now, if there is a confounder $C_i$ that is associated with both $X$ and $Y$, then the estimate of $\beta_1$ in Formula 1 will be biased. An unbiased estimate of $\beta_1$ can be obtained by adjusting for the confounder:
 
-\\ \text{Formula 2: } Y_i = \beta_0 + \beta_1 X_i + \beta_2 C_i + \epsilon_i,\\ i=1 \dots n \\
+$$\text{Formula 2: } Y_i = \beta_0 + \beta_1 X_i + \beta_2 C_i + \epsilon_i,\ i=1 \dots n$$
 
-When there are no unmeasured confounders, \\\beta_1\\ can be considered to be the conditional causal effect of \\X\\ on \\Y\\ given \\C\\.
+When there are no unmeasured confounders, $\beta_1$ can be considered to be the conditional causal effect of $X$ on $Y$ given $C$.
 
-\\ \text{Formula 3: } \beta_1 = E\[Y\|X, C=1\] - E\[Y\|X, C=0\] \\
+$$\text{Formula 3: } \beta_1 = E[Y|X, C=1] - E[Y|X, C=0]$$
 
 A more complex situation occurs when there are multiple clusters in the data, such as patients within hospitals, or students within schools. In this case, a random intercept can be added to the model to account for the correlation within clusters:
 
-\\ \text{Formula 4: } Y\_{ij} = \beta_0 + u\_{0j} + \beta_1 X\_{ij} + \epsilon\_{ij} \\
+$$\text{Formula 4: } Y_{ij} = \beta_0 + u_{0j} + \beta_1 X_{ij} + \epsilon_{ij}$$
 
-where \\u\_{0j} \sim N(0, \sigma_u^2)\\ represents the random intercept for cluster \\j\\, and \\\epsilon\_{ij} \sim N(0, \sigma_e^2)\\ represents the individual-level error term.
+where $u_{0j} \sim N(0, \sigma_u^2)$ represents the random intercept for cluster $j$, and $\epsilon_{ij} \sim N(0, \sigma_e^2)$ represents the individual-level error term.
 
-The key question is: **Does the random intercept \\u\_{0j}\\ adequately control for cluster-level confounding?**
+The key question is: **Does the random intercept** $u_{0j}$ adequately control for cluster-level confounding?
 
 # Simulation study
 

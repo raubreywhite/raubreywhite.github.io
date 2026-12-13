@@ -2,9 +2,13 @@ Peer-Reviewed Research
 
 # Publications
 
-101 publications · 70,196 citations · h-index 47
+102 publications · 70,571 citations · h-index 48
 
 2026
+
+102Virtual goal management training for executive dysfunction after COVID-19: a randomized controlled trial (TRAINCOVID)
+
+Buer et al. · *Journal of the International Neuropsychological Society* [\[ DOI \]](https://doi.org/10.1017/S135561772610246X) [\[ PDF \]](https://www.rwhite.no/articles/2026-buer-traincovid.pdf)
 
 101Interpreting exploratory immune signals and parent-reported outcomes after labour epidural analgesia: a reply
 
