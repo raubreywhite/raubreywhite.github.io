@@ -108,6 +108,8 @@ R packages — GitHub
 
 [checkit](https://www.rwhite.no/checkit/)[cohort](https://www.rwhite.no/cohort/)[cs9](https://niphr.github.io/cs9)[csdocs](https://niphr.github.io/csdocs/)[csstyle](https://niphr.github.io/csstyle/)[MOMO](https://github.com/EuroMOMOnetwork/MOMO/)[pbn](https://www.rwhite.no/pbn/)[writeit](https://www.rwhite.no/writeit/)
 
+For writeit: [reporting guidelines as checklist files](guidelines.llms.md).
+
 ## Key Publications
 
 2026

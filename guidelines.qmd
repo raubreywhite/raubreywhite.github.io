@@ -1,0 +1,79 @@
+---
+pagetitle: "Reporting guidelines"
+page-layout: full
+---
+
+```{=html}
+<style>
+.glWrap { margin-top: 18px }
+.gl { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.4 }
+.gl th { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #8a7a64; font-weight: 500; text-align: left; padding: 8px 18px 8px 0 }
+.gl td { border-top: 1px solid #e3d9c8; padding: 11px 18px 11px 0; vertical-align: top }
+.gl td:nth-child(1), .gl td:nth-child(4), .gl td:nth-child(6) { white-space: nowrap }
+.page div.sourceCode { max-width: 70ch; margin: 14px 0 0 }
+@media (max-width: 760px) {
+  .gl thead { display: none }
+  .gl tr { display: block; border-top: 1px solid #e3d9c8; padding: 11px 0 }
+  .gl td { display: inline-block; border: 0; padding: 0 14px 0 0 }
+  .gl td:nth-child(1), .gl td:nth-child(2) { display: block }
+  .gl td:nth-child(1) { font-weight: 600 }
+  .page div.sourceCode { font-size: 13px }
+}
+</style>
+<div class="page">
+<div class="mast"><div>
+<p class="kick">Checklists as files</p>
+<h1 class="name">Reporting guidelines</h1>
+<p class="sub">For papers written with the R package writeit</p>
+</div></div>
+<p class="lead">Each file holds the items of one published reporting checklist. <a href="https://www.rwhite.no/writeit/">writeit</a> reads it and writes the filled-in checklist of a manuscript.</p>
+<p class="bodyp">The text of each item is word for word that of the source. The head of each file names the article, its authors and the licence. The licence of a file is that of its checklist.</p>
+
+<h2 class="H">Checklists</h2>
+```
+
+```{r}
+#| echo: false
+#| results: asis
+esc <- function(x) return(gsub("<", "&lt;", gsub("&", "&amp;", x, fixed = TRUE), fixed = TRUE))
+index <- yaml::read_yaml("guidelines/index.yml")
+rows <- vapply(index, function(g) {
+  file <- paste0("guidelines/", g$file)
+  md5 <- unname(tools::md5sum(file))
+  if (!identical(md5, g$md5)) {
+    stop("guidelines/index.yml: the md5 of ", g$file, " must be \"", md5, "\".")
+  }
+  source <- yaml::read_yaml(file)$source
+  return(paste0(
+    "<tr><td>", esc(g$title), "</td><td>", esc(g$about), "</td><td>",
+    esc(g$version), "</td><td>", esc(g$licence), "</td><td><a href=\"", source,
+    "\">Article</a></td><td><a href=\"", file, "\">", g$file, "</a></td></tr>"
+  ))
+}, character(1))
+cat(
+  "```{=html}",
+  "<div class=\"glWrap\"><table class=\"gl\">",
+  "<thead><tr><th>Name</th><th>Study type</th><th>Version</th><th>Licence</th><th>Source</th><th>File</th></tr></thead>",
+  "<tbody>", rows, "</tbody></table></div>",
+  "```",
+  sep = "\n"
+)
+```
+
+```{=html}
+<h2 class="H">Get a file</h2>
+<p class="bodyp">Run these calls in the top folder of the project. The first lists the checklists and writes no file. The second writes <code>guidelines/strobe.yml</code>.</p>
+```
+
+```r
+writeit::get_guideline()
+writeit::get_guideline("strobe")
+```
+
+```{=html}
+<h2 class="H">Use your own file</h2>
+<p class="bodyp">Put your file in the folder <code>guidelines/</code> of the project, as <code>guidelines/&lt;id&gt;.yml</code>. The help page of <a href="https://www.rwhite.no/writeit/reference/read_guidelines.html"><code>read_guidelines()</code></a> gives its keys, and that function checks the file.</p>
+
+<div class="foot"><span class="mail"><a href="mailto:hello@rwhite.no">hello@rwhite.no</a></span><div class="links"><a href="https://github.com/raubreywhite">GitHub</a><a href="https://x.com/raubreywhite">X</a><a href="https://no.linkedin.com/in/richard-white4">LinkedIn</a></div></div>
+</div>
+```

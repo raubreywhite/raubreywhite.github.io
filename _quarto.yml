@@ -9,6 +9,7 @@ resources:
   - "resources/*"
   - "articles/*"
   - "presentations/*"
+  - "guidelines/*.yml"
 
 website:
   title: "White, Ph.D."

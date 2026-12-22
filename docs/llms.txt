@@ -50,3 +50,4 @@
 - [Stadig flere barn til legen med utmattelse etter pandemien](https://www.rwhite.no/post/2025-03-13-stadig-flere-barn-til-legen-med-utmattelse-etter-pandemien/index.llms.md)
 - [Biased statistics about long-term consequences of COVID-19](https://www.rwhite.no/post/2024-05-03-biased-statistics-about-long-term-consequences-of-covid-19/index.llms.md)
 - [Eksplosiv økning: Barn sliter med hukommelsen](https://www.rwhite.no/post/2025-06-13-eksplosiv-okning-barn-sliter-med-hukommelsen/index.llms.md)
+- [guidelines](https://www.rwhite.no/guidelines.llms.md)

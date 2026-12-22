@@ -1,0 +1,226 @@
+# Source: Table 2 of this article.
+# Transparent Reporting of Observational Studies Emulating a Target Trial: The
+# TARGET Statement. JAMA. 2025;334(12):1084-1093. doi:10.1001/jama.2025.13350
+# Authors: Cashin AG, Hansford HJ, Hernán MA, Swanson SA, Lee H, Jones MD, et
+# al.
+# Licence: CC BY-ND 4.0, https://creativecommons.org/licenses/by-nd/4.0/.
+# Republished with permission from the TARGET group.
+# `section`, `topic` and `text` are from the checklist, with each `text` word for
+# word, and `kind`, `designs` and `reported_in`, the split into entries and the
+# letters and prefixes of `item` are ours.
+
+id: target
+title: TARGET
+version: "2025"
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13084563/
+citation: "Cashin AG, Hansford HJ, Hernán MA, Swanson SA, Lee H, Jones MD, et al. Transparent Reporting of Observational Studies Emulating a Target Trial: The TARGET Statement. JAMA. 2025;334(12):1084-1093. doi:10.1001/jama.2025.13350"
+# Item 6 (target trial specification) and item 7 (target trial emulation) sit
+# side by side in Table 2. Each cell is its own entry: "6" and "7" for the
+# heading cells, then "6a" to "6h" and "7a" to "7f", "7g.i", "7g.ii",
+# "7h.i", "7h.ii". The text of 6 and 7 keeps the bold heading of the cell.
+items:
+  - item: "1a"
+    section: "Abstract"
+    topic: "Abstract"
+    kind: prose
+    text: "Identify that the study attempts to emulate a target trial using observational data. State the study objectives and briefly summarize the specified target trial."
+  - item: "1b"
+    section: "Abstract"
+    topic: "Abstract"
+    kind: prose
+    text: "Report the data sources used for emulation."
+  - item: "1c"
+    section: "Abstract"
+    topic: "Abstract"
+    kind: prose
+    text: "Summarize key assumptions, statistical methods, findings and conclusions."
+  - item: "2"
+    section: "Introduction"
+    topic: "Background"
+    kind: prose
+    text: "Describe the scientific background of the study and the gap in knowledge."
+  - item: "3"
+    section: "Introduction"
+    topic: "Causal question"
+    kind: prose
+    text: "Summarize the causal question."
+  - item: "4"
+    section: "Introduction"
+    topic: "Rationale"
+    kind: prose
+    text: "Describe the rationale for emulating a target trial with the available data. Cite randomized trials informing the design of the target trial if applicable."
+  - item: "5"
+    section: "Methods"
+    topic: "Data sources"
+    kind: prose
+    text: "Cite the data sources contributing to the analyses and for each one describe the following: original purpose, type, the geographic locations, setting and time-period. If relevant, describe how the data were linked or pooled."
+  - item: "6"
+    section: "Methods"
+    topic: "Target trial specification"
+    kind: prose
+    text: "Target trial specification Specify the components of the target trial protocol that would answer the causal question."
+  - item: "7"
+    section: "Methods"
+    topic: "Target trial emulation"
+    kind: prose
+    text: "Target trial emulation Describe how the components of the target trial protocol were emulated with the observational data, including how all variables were measured or ascertained."
+  - item: "6a"
+    section: "Methods"
+    topic: "Eligibility criteria"
+    kind: prose
+    text: "Describe the eligibility criteria."
+  - item: "7a"
+    section: "Methods"
+    topic: "Eligibility criteria"
+    kind: prose
+    text: "Describe how the eligibility criteria were operationalized with the data."
+  - item: "6b"
+    section: "Methods"
+    topic: "Treatment strategies"
+    kind: prose
+    text: "Describe the treatment strategies that would be compared."
+  - item: "7b"
+    section: "Methods"
+    topic: "Treatment strategies"
+    kind: prose
+    text: "Describe how the treatment strategies were operationalized with the data."
+  - item: "6c"
+    section: "Methods"
+    topic: "Assignment procedures"
+    kind: prose
+    text: "Report that eligible individuals would be randomly assigned to treatment strategies and may be aware of their treatment allocation."
+  - item: "7c"
+    section: "Methods"
+    topic: "Assignment procedures"
+    kind: prose
+    text: "Describe how assignment to treatment strategies was operationalized with the data."
+  - item: "6d"
+    section: "Methods"
+    topic: "Follow-up"
+    kind: prose
+    text: "Clarify that follow-up would start at time of assignment to the treatment strategies. Specify when follow-up would end."
+  - item: "7d"
+    section: "Methods"
+    topic: "Follow-up"
+    kind: prose
+    text: "Clarify that follow-up starts at the time individuals were assigned to the treatment strategies. Describe how the end of follow-up was operationalized with the data."
+  - item: "6e"
+    section: "Methods"
+    topic: "Outcomes"
+    kind: prose
+    text: "Describe the outcomes."
+  - item: "7e"
+    section: "Methods"
+    topic: "Outcomes"
+    kind: prose
+    text: "Describe how the outcomes were operationalized with the data."
+  - item: "6f"
+    section: "Methods"
+    topic: "Causal contrasts"
+    kind: prose
+    text: "Describe the causal contrasts of interest, including effect measures."
+  - item: "7f"
+    section: "Methods"
+    topic: "Causal contrasts"
+    kind: prose
+    text: "Describe how the causal contrasts were operationalized with the data, including effect measures."
+  - item: "6g"
+    section: "Methods"
+    topic: "Identifying assumptions"
+    kind: prose
+    text: "Describe assumptions that would be made to identify each causal estimand. Describe the variables, if any, related to these assumptions."
+  - item: "7g.i"
+    section: "Methods"
+    topic: "Identifying assumptions"
+    kind: prose
+    text: "For each causal estimand, describe assumptions made to identify it, including assumptions regarding baseline confounding due to lack of randomization."
+  - item: "7g.ii"
+    section: "Methods"
+    topic: "Identifying assumptions"
+    kind: prose
+    text: "Describe how the variables related to these assumptions were operationalized with the data"
+  - item: "6h"
+    section: "Methods"
+    topic: "Data analysis plan"
+    kind: prose
+    text: "For each causal estimand, describe the data analysis procedures and any associated statistical modelling assumptions, including approaches for handling missing data."
+  - item: "7h.i"
+    section: "Methods"
+    topic: "Data analysis plan"
+    kind: prose
+    text: "For each causal estimand, describe the data analysis procedures and any associated statistical modelling assumptions, including approaches for handling missing data."
+  - item: "7h.ii"
+    section: "Methods"
+    topic: "Data analysis plan"
+    kind: prose
+    text: "For each causal estimand, describe any additional analyses conducted to assess the sensitivity of the results to the choice of operationalizations, assumptions and analysis."
+  - item: "8"
+    section: "Results"
+    topic: "Participant selection"
+    kind: result
+    text: "Report numbers of individuals assessed for eligibility, eligible, and assigned to each treatment strategy. A flow diagram is strongly recommended."
+  - item: "9"
+    section: "Results"
+    topic: "Baseline data"
+    kind: result
+    text: "Describe the distribution of characteristics of individuals at baseline, by treatment strategy."
+  - item: "10"
+    section: "Results"
+    topic: "Follow-up"
+    kind: result
+    text: "Summarize length of follow-up and describe reasons for end of follow-up for each treatment strategy and causal contrast."
+  - item: "11"
+    section: "Results"
+    topic: "Missing data"
+    kind: result
+    text: "Describe the frequency of missing data in all variables, by treatment strategy when applicable."
+  - item: "12"
+    section: "Results"
+    topic: "Outcomes"
+    kind: result
+    text: "Describe the frequency or distribution of each outcome, by treatment strategy."
+  - item: "13"
+    section: "Results"
+    topic: "Effect estimates"
+    kind: result
+    text: "Report the effect estimates for each causal contrast with corresponding measures of precision, including both absolute and relative measures of effect, when applicable."
+  - item: "14"
+    section: "Results"
+    topic: "Additional analyses"
+    kind: result
+    text: "Report results of all analyses to assess the sensitivity of the estimates to choices in operationalizations, assumptions and analysis."
+  - item: "15"
+    section: "Discussion"
+    topic: "Interpretation"
+    kind: prose
+    text: "Provide an interpretation of the key findings."
+  - item: "16"
+    section: "Discussion"
+    topic: "Limitations"
+    kind: prose
+    text: "Discuss the limitations of the study considering differences between the target trial and its emulation and the plausibility of assumptions, including assumptions regarding baseline confounding due to lack of randomization."
+  - item: "17"
+    section: "Other information"
+    topic: "Ethics"
+    kind: author
+    text: "Provide the institutional research board or ethics committee that approved the study and approval numbers, if relevant."
+  - item: "18"
+    section: "Other information"
+    topic: "Registration"
+    kind: author
+    text: "State whether, when and where the study protocol was registered."
+  - item: "19"
+    section: "Other information"
+    topic: "Sharing of study materials"
+    kind: author
+    text: "Provide information on whether data, analytic code and/or other materials are accessible, and where and how they can be accessed."
+  - item: "20"
+    section: "Other information"
+    topic: "Funding sources"
+    kind: author
+    text: "Provide the sources of funding and detail the role of the funders in the design, conduct and reporting of the study."
+  - item: "21"
+    section: "Other information"
+    topic: "Conflicts of interest"
+    kind: author
+    text: "State any conflicts of interest and financial disclosures for all authors."

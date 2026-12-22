@@ -1,0 +1,363 @@
+# Source: Tables 2 and 3 of this article.
+# TRIPOD+AI statement: updated guidance for reporting clinical prediction
+# models that use regression or machine learning methods. BMJ.
+# 2024;385:e078378. doi:10.1136/bmj-2023-078378
+# Authors: Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B,
+# et al.
+# Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+# `section`, `topic` and `text` are from the checklist, with each `text` word for
+# word, and `kind`, `designs` and `reported_in`, the split into entries and the
+# letters and prefixes of `item` are ours.
+
+id: tripod-ai
+title: TRIPOD+AI
+version: "2024"
+source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11019967/
+citation: "Collins GS, Moons KGM, Dhiman P, Riley RD, Beam AL, Van Calster B, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378. doi:10.1136/bmj-2023-078378"
+designs: [development, evaluation]
+# Main items: `designs` comes from the "Applies to" cell. D gives
+# [development], E gives [evaluation], and D;E omits `designs` (both).
+# Abstract items (Table 3) take the prefix "abs" and have no "Applies to"
+# cell. The source marks abs7 and abs10 with a dagger footnote, "Relevant
+# only to studies describing the development of a prediction model", so they
+# carry [development]. The other abstract items omit `designs` (both).
+items:
+  - item: "1"
+    section: "Title"
+    topic: "Title"
+    kind: prose
+    text: "Identify the study as developing or evaluating the performance of a multivariable prediction model, the target population, and the outcome to be predicted"
+  - item: "2"
+    section: "Abstract"
+    topic: "Abstract"
+    kind: prose
+    text: "See TRIPOD+AI for Abstracts checklist"
+  - item: "3a"
+    section: "Introduction"
+    topic: "Background"
+    kind: prose
+    text: "Explain the healthcare context (including whether diagnostic or prognostic) and rationale for developing or evaluating the prediction model, including references to existing models"
+  - item: "3b"
+    section: "Introduction"
+    topic: "Background"
+    kind: prose
+    text: "Describe the target population and the intended purpose of the prediction model in the context of the care pathway, including its intended users (eg, healthcare professionals, patients, public)"
+  - item: "3c"
+    section: "Introduction"
+    topic: "Background"
+    kind: prose
+    text: "Describe any known health inequalities between sociodemographic groups"
+  - item: "4"
+    section: "Introduction"
+    topic: "Objectives"
+    kind: prose
+    text: "Specify the study objectives, including whether the study describes the development or validation of a prediction model (or both)"
+  - item: "5a"
+    section: "Methods"
+    topic: "Data"
+    kind: prose
+    text: "Describe the sources of data separately for the development and evaluation datasets (eg, randomised trial, cohort, routine care or registry data), the rationale for using these data, and representativeness of the data"
+  - item: "5b"
+    section: "Methods"
+    topic: "Data"
+    kind: prose
+    text: "Specify the dates of the collected participant data, including start and end of participant accrual; and, if applicable, end of follow-up"
+  - item: "6a"
+    section: "Methods"
+    topic: "Participants"
+    kind: prose
+    text: "Specify key elements of the study setting (eg, primary care, secondary care, general population) including the number and location of centres"
+  - item: "6b"
+    section: "Methods"
+    topic: "Participants"
+    kind: prose
+    text: "Describe the eligibility criteria for study participants"
+  - item: "6c"
+    section: "Methods"
+    topic: "Participants"
+    kind: prose
+    text: "Give details of any treatments received, and how they were handled during model development or evaluation, if relevant"
+  - item: "7"
+    section: "Methods"
+    topic: "Data preparation"
+    kind: prose
+    text: "Describe any data pre-processing and quality checking, including whether this was similar across relevant sociodemographic groups"
+  - item: "8a"
+    section: "Methods"
+    topic: "Outcome"
+    kind: prose
+    text: "Clearly define the outcome that is being predicted and the time horizon, including how and when assessed, the rationale for choosing this outcome, and whether the method of outcome assessment is consistent across sociodemographic groups"
+  - item: "8b"
+    section: "Methods"
+    topic: "Outcome"
+    kind: prose
+    text: "If outcome assessment requires subjective interpretation, describe the qualifications and demographic characteristics of the outcome assessors"
+  - item: "8c"
+    section: "Methods"
+    topic: "Outcome"
+    kind: prose
+    text: "Report any actions to blind assessment of the outcome to be predicted"
+  - item: "9a"
+    section: "Methods"
+    topic: "Predictors"
+    kind: prose
+    designs: [development]
+    text: "Describe the choice of initial predictors (eg, literature, previous models, all available predictors) and any pre-selection of predictors before model building"
+  - item: "9b"
+    section: "Methods"
+    topic: "Predictors"
+    kind: prose
+    text: "Clearly define all predictors, including how and when they were measured (and any actions to blind assessment of predictors for the outcome and other predictors)"
+  - item: "9c"
+    section: "Methods"
+    topic: "Predictors"
+    kind: prose
+    text: "If predictor measurement requires subjective interpretation, describe the qualifications and demographic characteristics of the predictor assessors"
+  - item: "10"
+    section: "Methods"
+    topic: "Sample size"
+    kind: prose
+    text: "Explain how the study size was arrived at (separately for development and evaluation), and justify that the study size was sufficient to answer the research question. Include details of any sample size calculation"
+  - item: "11"
+    section: "Methods"
+    topic: "Missing data"
+    kind: prose
+    text: "Describe how missing data were handled. Provide reasons for omitting any data"
+  - item: "12a"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    designs: [development]
+    text: "Describe how the data were used (eg, for development and evaluation of model performance) in the analysis, including whether the data were partitioned, considering any sample size requirements"
+  - item: "12b"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    designs: [development]
+    text: "Depending on the type of model, describe how predictors were handled in the analyses (functional form, rescaling, transformation, or any standardisation)"
+  - item: "12c"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    designs: [development]
+    text: "Specify the type of model, rationale†, all model building steps, including any hyperparameter tuning, and method for internal validation"
+  - item: "12d"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    text: "Describe if and how any heterogeneity in estimates of model parameter values and model performance was handled and quantified across clusters (eg, hospitals, countries). See TRIPOD-Cluster for additional considerations‡"
+  - item: "12e"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    text: "Specify all measures and plots used (and their rationale) to evaluate model performance (eg, discrimination, calibration, clinical utility) and, if relevant, to compare multiple models"
+  - item: "12f"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    designs: [evaluation]
+    text: "Describe any model updating (eg, recalibration) arising from the model evaluation, either overall or for particular sociodemographic groups or settings"
+  - item: "12g"
+    section: "Methods"
+    topic: "Analytical methods"
+    kind: prose
+    designs: [evaluation]
+    text: "For model evaluation, describe how the model predictions were calculated (eg, formula, code, object, application programming interface)"
+  - item: "13"
+    section: "Methods"
+    topic: "Class imbalance"
+    kind: prose
+    text: "If class imbalance methods were used, state why and how this was done, and any subsequent methods to recalibrate the model or the model predictions"
+  - item: "14"
+    section: "Methods"
+    topic: "Fairness"
+    kind: prose
+    text: "Describe any approaches that were used to address model fairness and their rationale"
+  - item: "15"
+    section: "Methods"
+    topic: "Model output"
+    kind: prose
+    designs: [development]
+    text: "Specify the output of the prediction model (eg, probabilities, classification). Provide details and rationale for any classification and how the thresholds were identified"
+  - item: "16"
+    section: "Methods"
+    topic: "Training versus evaluation"
+    kind: prose
+    text: "Identify any differences between the development and evaluation data in healthcare setting, eligibility criteria, outcome, and predictors"
+  - item: "17"
+    section: "Methods"
+    topic: "Ethical approval"
+    kind: author
+    text: "Name the institutional research board or ethics committee that approved the study and describe the participant informed consent or the ethics committee waiver of informed consent"
+  - item: "18a"
+    section: "Open science"
+    topic: "Funding"
+    kind: author
+    text: "Give the source of funding and the role of the funders for the present study"
+  - item: "18b"
+    section: "Open science"
+    topic: "Conflicts of interest"
+    kind: author
+    text: "Declare any conflicts of interest and financial disclosures for all authors"
+  - item: "18c"
+    section: "Open science"
+    topic: "Protocol"
+    kind: author
+    text: "Indicate where the study protocol can be accessed or state that a protocol was not prepared"
+  - item: "18d"
+    section: "Open science"
+    topic: "Registration"
+    kind: author
+    text: "Provide registration information for the study, including register name and registration number, or state that the study was not registered"
+  - item: "18e"
+    section: "Open science"
+    topic: "Data sharing"
+    kind: author
+    text: "Provide details of the availability of the study data"
+  - item: "18f"
+    section: "Open science"
+    topic: "Code sharing"
+    kind: author
+    text: "Provide details of the availability of the analytical code§"
+  - item: "19"
+    section: "Patient and public involvement"
+    topic: "Patient and public involvement"
+    kind: prose
+    text: "Provide details of any patient and public involvement during the design, conduct, reporting, interpretation, or dissemination of the study or state no involvement"
+  - item: "20a"
+    section: "Result"
+    topic: "Participants"
+    kind: result
+    text: "Describe the flow of participants through the study, including the number of participants with and without the outcome and, if applicable, a summary of the follow-up time. A diagram may be helpful"
+  - item: "20b"
+    section: "Result"
+    topic: "Participants"
+    kind: result
+    text: "Report the characteristics overall and, where applicable, for each data source or setting, including the key dates, key predictors (including demographics), treatments received, sample size, number of outcome events, follow-up time, and amount of missing data. A table may be helpful. Report any differences across key demographic groups"
+  - item: "20c"
+    section: "Result"
+    topic: "Participants"
+    kind: result
+    designs: [evaluation]
+    text: "For model evaluation, show a comparison with the development data of the distribution of important predictors (demographics, predictors, and outcome)"
+  - item: "21"
+    section: "Result"
+    topic: "Model development"
+    kind: result
+    text: "Specify the number of participants and outcome events in each analysis (eg, for model development, hyperparameter tuning, model evaluation)"
+  - item: "22"
+    section: "Result"
+    topic: "Model specification"
+    kind: result
+    designs: [development]
+    text: "Provide details of the full prediction model (eg, formula, code, object, application programming interface) to allow predictions in new individuals and to enable third party evaluation and implementation, including any restrictions to access or reuse (eg, freely available, proprietary)¶"
+  - item: "23a"
+    section: "Result"
+    topic: "Model performance"
+    kind: result
+    text: "Report model performance estimates with confidence intervals, including for any key subgroups (eg, sociodemographic). Consider plots to aid presentation"
+  - item: "23b"
+    section: "Result"
+    topic: "Model performance"
+    kind: result
+    text: "If examined, report results of any heterogeneity in model performance across clusters. See TRIPOD-Cluster for additional details‡"
+  - item: "24"
+    section: "Result"
+    topic: "Model updating"
+    kind: result
+    designs: [evaluation]
+    text: "Report the results from any model updating, including the updated model and subsequent performance"
+  - item: "25"
+    section: "Discussion"
+    topic: "Interpretation"
+    kind: prose
+    text: "Give an overall interpretation of the main results, including issues of fairness in the context of the objectives and previous studies"
+  - item: "26"
+    section: "Discussion"
+    topic: "Limitations"
+    kind: prose
+    text: "Discuss any limitations of the study (such as a non-representative sample, sample size, overfitting, missing data) and their effects on any biases, statistical uncertainty, and generalisability"
+  - item: "27a"
+    section: "Discussion"
+    topic: "Usability of the model in the context of current care"
+    kind: prose
+    designs: [development]
+    text: "Describe how poor quality or unavailable input data (eg, predictor values) should be assessed and handled when implementing the prediction model"
+  - item: "27b"
+    section: "Discussion"
+    topic: "Usability of the model in the context of current care"
+    kind: prose
+    designs: [development]
+    text: "Specify whether users will be required to interact in the handling of the input data or use of the model, and what level of expertise is required of users"
+  - item: "27c"
+    section: "Discussion"
+    topic: "Usability of the model in the context of current care"
+    kind: prose
+    text: "Discuss any next steps for future research, with a specific view to applicability and generalisability of the model"
+  - item: "abs1"
+    section: "Abstract: Title"
+    topic: "Title"
+    kind: prose
+    text: "Identify the study as developing or evaluating the performance of a multivariable prediction model, the target population, and the outcome to be predicted"
+  - item: "abs2"
+    section: "Abstract: Background"
+    topic: "Background"
+    kind: prose
+    text: "Provide a brief explanation of the healthcare context and rationale for developing or evaluating the performance of all models"
+  - item: "abs3"
+    section: "Abstract: Objectives"
+    topic: "Objectives"
+    kind: prose
+    text: "Specify the study objectives, including whether the study describes model development, evaluation, or both"
+  - item: "abs4"
+    section: "Abstract: Methods"
+    topic: "Methods"
+    kind: prose
+    text: "Describe the sources of data"
+  - item: "abs5"
+    section: "Abstract: Methods"
+    topic: "Methods"
+    kind: prose
+    text: "Describe the eligibility criteria and setting where the data were collected"
+  - item: "abs6"
+    section: "Abstract: Methods"
+    topic: "Methods"
+    kind: prose
+    text: "Specify the outcome to be predicted by the model, including time horizon of predictions in case of prognostic models"
+  - item: "abs7"
+    section: "Abstract: Methods"
+    topic: "Methods"
+    kind: prose
+    designs: [development]
+    text: "Specify the type of model, a summary of the model-building steps, and the method for internal validation†"
+  - item: "abs8"
+    section: "Abstract: Methods"
+    topic: "Methods"
+    kind: prose
+    text: "Specify the measures used to assess model performance (eg, discrimination, calibration, clinical utility)"
+  - item: "abs9"
+    section: "Abstract: Results"
+    topic: "Results"
+    kind: result
+    text: "Report the number of participants and outcome events"
+  - item: "abs10"
+    section: "Abstract: Results"
+    topic: "Results"
+    kind: prose
+    designs: [development]
+    text: "Summarise the predictors in the final model†"
+  - item: "abs11"
+    section: "Abstract: Results"
+    topic: "Results"
+    kind: result
+    text: "Report model performance estimates (with confidence intervals)"
+  - item: "abs12"
+    section: "Abstract: Discussion"
+    topic: "Discussion"
+    kind: prose
+    text: "Give an overall interpretation of the main results"
+  - item: "abs13"
+    section: "Abstract: Registration"
+    topic: "Registration"
+    kind: author
+    text: "Give the registration number and name of the registry or repository"

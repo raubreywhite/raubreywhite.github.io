@@ -1,0 +1,46 @@
+# The reporting checklists of https://www.rwhite.no/guidelines.html, read by
+# writeit::get_guideline(). The head of each file names its source and licence.
+# The key md5 is that of the bytes of the file. The render of guidelines.qmd
+# stops when it is not.
+- id: strobe
+  title: STROBE
+  about: Cohort, case-control and cross-sectional studies
+  version: "2007"
+  licence: CC BY
+  file: strobe.yml
+  md5: "306f56e5c740b62fd35dde9a098f3d8e"
+- id: record
+  title: RECORD
+  about: Observational studies of routinely collected health data
+  version: "2015"
+  licence: CC BY 4.0
+  file: record.yml
+  md5: "906b28e7f89014b2eba92cea766a88f3"
+- id: record-pe
+  title: RECORD-PE
+  about: Drug studies with routinely collected health data
+  version: "2018"
+  licence: CC BY 4.0
+  file: record-pe.yml
+  md5: "6ba63e87c510914ea35c60d7318c1bf4"
+- id: target
+  title: TARGET
+  about: Observational studies that emulate a target trial
+  version: "2025"
+  licence: CC BY-ND 4.0
+  file: target.yml
+  md5: "10655931cd8d27056e67d3ef85c2de1c"
+- id: agrema
+  title: AGReMA
+  about: Mediation analyses of trials and observational studies
+  version: "2021"
+  licence: CC BY-NC-ND 3.0
+  file: agrema.yml
+  md5: "e951549334edc52fc3c6d67f871328c4"
+- id: tripod-ai
+  title: TRIPOD+AI
+  about: Development or evaluation of clinical prediction models
+  version: "2024"
+  licence: CC BY 4.0
+  file: tripod-ai.yml
+  md5: "cc9b817012922dd22265e68d4442fa4d"

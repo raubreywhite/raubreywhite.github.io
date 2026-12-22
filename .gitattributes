@@ -1,0 +1,4 @@
+# guidelines/index.yml holds the md5 of these files, so their bytes stay the same
+# on each computer.
+guidelines/*.yml text eol=lf
+docs/guidelines/*.yml text eol=lf
