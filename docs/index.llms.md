@@ -18,7 +18,7 @@ From 2015 to 2022 he was statistical lead for the Norwegian Mortality Monitoring
 
 Publications
 
-[70,571](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
+[70,718](https://scholar.google.com/citations?user=75oKEWoAAAAJ&hl=en&oi=ao)
 
 Citations
 
@@ -102,11 +102,11 @@ Technical Lead · 2019–2023
 
 R packages — CRAN
 
-[attrib](https://niphr.github.io/attrib/)[cohort](https://www.rwhite.no/cohort/)[csalert](https://niphr.github.io/csalert/)[csdata](https://niphr.github.io/csdata/)[csdb](https://niphr.github.io/csdb/)[csmaps](https://niphr.github.io/csmaps/)[csstyle](https://niphr.github.io/csstyle/)[cstidy](https://niphr.github.io/cstidy/)[cstime](https://niphr.github.io/cstime/)[csutil](https://niphr.github.io/csutil/)[org](https://www.rwhite.no/org/)[plnr](https://www.rwhite.no/plnr/)
+[attrib](https://niphr.github.io/attrib/)[csalert](https://niphr.github.io/csalert/)[csdata](https://niphr.github.io/csdata/)[csdb](https://niphr.github.io/csdb/)[csmaps](https://niphr.github.io/csmaps/)[csstyle](https://niphr.github.io/csstyle/)[cstidy](https://niphr.github.io/cstidy/)[cstime](https://niphr.github.io/cstime/)[csutil](https://niphr.github.io/csutil/)[org](https://www.rwhite.no/org/)[plnr](https://www.rwhite.no/plnr/)
 
 R packages — GitHub
 
-[cs9](https://niphr.github.io/cs9)[csdocs](https://niphr.github.io/csdocs/)[MOMO](https://github.com/EuroMOMOnetwork/MOMO/)[pbn](https://www.rwhite.no/pbn/)
+[checkit](https://www.rwhite.no/checkit/)[cohort](https://www.rwhite.no/cohort/)[cs9](https://niphr.github.io/cs9)[csdocs](https://niphr.github.io/csdocs/)[MOMO](https://github.com/EuroMOMOnetwork/MOMO/)[pbn](https://www.rwhite.no/pbn/)[writeit](https://www.rwhite.no/writeit/)
 
 ## Key Publications
 
